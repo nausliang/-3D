@@ -1,0 +1,7 @@
+{
+  "name": "粒子 3D",
+  "description": "Real-time hand gesture controlled 3D particle system with AI-generated shapes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
